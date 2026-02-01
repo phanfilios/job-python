@@ -1,0 +1,11 @@
+#Logico Boolean Booleano
+#verdadero / falso : true / false
+
+numero = 10
+
+if numero = 10:
+   print("El numero verdadero es 10")
+   print("segunda linea")
+else:
+    print("El numero  NO es 10")
+print("Terminando programa")
